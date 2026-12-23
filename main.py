@@ -1,10 +1,7 @@
-ST = 52800
-rate = 0.02
-T = 70000
-Y = 0
+un = input("請輸入帳號：")
+pw = input("請輸入密碼：")
 
-while ST < T:
-    ST *= (1 + rate)
-    Y += 1
-
-print(f"{Y} 年後學費會高於或等於70000。")
+if un == pw:
+    print("帳號與密碼正確")
+else:
+    print("登入失敗")
